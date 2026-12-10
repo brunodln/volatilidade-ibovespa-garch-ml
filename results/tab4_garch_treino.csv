@@ -1,0 +1,11 @@
+,"GARCH(1,1)"
+mu,0.0508 (1.84)
+omega,0.0618 (3.32)
+alpha[1],0.0702 (5.75)
+beta[1],0.9075 (56.28)
+α+β,0.9777
+meia-vida (pregões),30.8
+vol. incondicional anual (%),26.4
+log-verossimilhança,-5567.7
+Ljung-Box z² (10) p-valor,0.003
+ARCH-LM z (5) p-valor,0.001

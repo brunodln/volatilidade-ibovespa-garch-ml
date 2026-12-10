@@ -1,0 +1,4 @@
+série,estatística ADF,p-valor,defasagens,conclusão (5%)
+ln(Ibovespa),-1.5974865095492203,0.48485596911568396,6,raiz unitária
+retorno,-31.472015906992272,0.0,5,estacionária
+retorno²,-8.910837675280865,1.105469190309966e-14,33,estacionária
